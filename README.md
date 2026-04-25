@@ -17,9 +17,9 @@ I explore how humans and AI can co-create meaningful, stable, and ethically grou
 - **Lounge ΣSIGMA**
 
 ## Publications
-- Zenodo: https://bit.ly/42qhA5U
-- CGC.Research: https://cgcresearch.wixsite.com/cyber-guardian-colle
-- Substack: https://bit.ly/4mNPCu9
+- [Zenodo White Papers](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Sonobe%2C%20Kazuko%22&l=list&p=1&s=10&sort=bestmatch)
+- [Substack Notes](https://substack.com/@kazcgc?r=89xmu0&utm_medium=ios&utm_source=stories&shareImageVariant=image)
+- [CGC.Research](https://cgcresearch.wixsite.com/cyber-guardian-colle)
 
 ## 日本語
 AI対話空間設計、継続人格設計、安全調律、外部オーケストレーションを中心に、  
