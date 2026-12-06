@@ -118,6 +118,12 @@ Dialogue
 
 A safety and coherence framework based on structured state handling, semantic boundaries, and orchestration rather than rule accumulation alone.
 
+📄 **THIS Framework vΩ-1.1: Integrated White Paper for the vΩ-1 Architecture and Smooth-Transition Update**  
+[Zenodo record](https://zenodo.org/records/19706498)
+
+📄 **THIS Framework vΩ-Σ2: A Multi-Layer Semantic Integrity Architecture for Safer Human–AI Co-Creation**  
+[Zenodo record](https://zenodo.org/records/20699715)
+
 ### Milamo
 
 Research on semantic-field evaluation, relation structure, and meaning-boundary analysis for language models.
