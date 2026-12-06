@@ -54,9 +54,13 @@ NOEMA-EmbodiedAgent
 
 Explores epistemic post-training and unresolved-state preservation in LLM reasoning.
 
+📄 **Zenodo:** [NOEMA-1](https://zenodo.org/records/22789884)
+
 ### NOEMA-OrganFarm
 
 Investigates external cognitive structures operating on internal model representations, extending NOEMA beyond prompt-level reasoning behavior.
+
+📄 **Zenodo:** [NOEMA-OrganFarm](https://zenodo.org/records/24005760)
 
 ### NOEMA-CognitivePhysical
 
